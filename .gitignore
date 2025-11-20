@@ -1,0 +1,37 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+
+# === Environnements virtuels ===
+.venv/
+env/
+venv/
+
+# === Jupyter et caches ===
+.ipynb_checkpoints/
+*.log
+.DS_Store
+
+# === Données brutes et sensibles ===
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.json
+*.zip
+*.pkl
+
+# === Streamlit cache ===
+.streamlit/
+.cache/
+__pycache__/
+
+# === Système ===
+Thumbs.db

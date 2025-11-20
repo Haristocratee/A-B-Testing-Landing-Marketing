@@ -1,0 +1,18 @@
+# === Core ===
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+
+# === Dashboard ===
+streamlit
+statsmodels
+
+# === Utilitaires ===
+scikit-learn
+openpyxl
+
+# === Optionnels (à activer si besoin) ===
+# pyarrow
+# cmake
