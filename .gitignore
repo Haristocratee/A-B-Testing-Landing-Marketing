@@ -19,15 +19,6 @@ venv/
 *.log
 .DS_Store
 
-# === Données brutes et sensibles ===
-data/raw/
-data/processed/
-*.csv
-*.xlsx
-*.json
-*.zip
-*.pkl
-
 # === Streamlit cache ===
 .streamlit/
 .cache/
